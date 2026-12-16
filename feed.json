@@ -1,0 +1,14 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "Pran Ya Mro",
+    "description": "",
+    "home_page_url": "https://pranyamro.github.io",
+    "feed_url": "https://pranyamro.github.io/feed.json",
+    "user_comment": "",
+    "icon": "https://pranyamro.github.io/media/website/Neon-PM-Portrait-Tech-Badge.png",
+    "author": {
+        "name": "Pran Ya Mro"
+    },
+    "items": [
+    ]
+}
