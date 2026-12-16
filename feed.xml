@@ -3,12 +3,71 @@
     <title>Pran Ya Mro</title>
     <link href="https://pranyamro.github.io/feed.xml" rel="self" />
     <link href="https://pranyamro.github.io" />
-    <updated>2026-12-16T21:11:06+06:00</updated>
+    <updated>2026-12-16T21:24:53+06:00</updated>
     <author>
         <name>Pran Ya Mro</name>
     </author>
     <id>https://pranyamro.github.io</id>
 
+    <entry>
+        <title>Understanding SQL Injection: A Common Web Security Vulnerability</title>
+        <author>
+            <name>Pran Ya Mro</name>
+        </author>
+        <link href="https://pranyamro.github.io/understanding-sql-injection-a-common-web-security-vulnerability/"/>
+        <id>https://pranyamro.github.io/understanding-sql-injection-a-common-web-security-vulnerability/</id>
+        <media:content url="https://pranyamro.github.io/media/posts/5/sqli.png" medium="image" />
+
+        <updated>2026-12-16T21:22:29+06:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://pranyamro.github.io/media/posts/5/sqli.png" alt="" />
+                    SQL Injection (SQLi) is one of the most well-known vulnerabilities in web application security. It occurs when an application handles user input insecurely and allows malicious SQL statements to interfere with database queries. Web applications often use SQL queries to retrieve, insert, update, or delete&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://pranyamro.github.io/media/posts/5/sqli.png" class="type:primaryImage" alt="" /></p>
+                <figure class="post__image"><img loading="lazy"  src="https://medium.com/@ekenejosepha13/sql-injection-sqli-for-beginners-using-burp-suite-to-exploit-database-flaws-224b92fcdb4b" alt="" data-is-external-image="true"></figure>SQL Injection (SQLi) is one of the most well-known vulnerabilities in web application security. It occurs when an application handles user input insecurely and allows malicious SQL statements to interfere with database queries.</p>
+<h3>How Does SQL Injection Happen?</h3>
+<p>Web applications often use SQL queries to retrieve, insert, update, or delete information from databases.</p>
+<p>When user input is directly included in SQL queries without proper validation or parameterization, attackers may manipulate the query logic.</p>
+<h3>Common Types of SQL Injection</h3>
+<ul>
+<li>
+<p><strong>In-band SQL Injection:</strong> Attackers receive results through the same communication channel.</p>
+</li>
+<li>
+<p><strong>Blind SQL Injection:</strong> Attackers infer information through application responses.</p>
+</li>
+<li>
+<p><strong>Out-of-band SQL Injection:</strong> Data is retrieved through a separate communication channel.</p>
+</li>
+</ul>
+<h3>How to Prevent SQL Injection</h3>
+<ol start="1">
+<li>
+<p>Use parameterized queries and prepared statements.</p>
+</li>
+<li>
+<p>Validate user input.</p>
+</li>
+<li>
+<p>Apply least-privilege database permissions.</p>
+</li>
+<li>
+<p>Avoid exposing detailed database errors.</p>
+</li>
+<li>
+<p>Perform regular security assessments.</p>
+</li>
+</ol>
+<h3>Final Thoughts</h3>
+<p>SQL Injection remains an important topic for developers and penetration testers. Understanding how it works helps security professionals identify weaknesses and build more secure applications.</p>
+<p><em>Always perform security testing in authorized environments.</em></p>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>Hi, I&#x27;m Pran Ya Mro</title>
         <author>
