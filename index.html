@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pran Ya Mro | Cybersecurity Portfolio</title>
+  <meta name="description" content="Official portfolio of Pran Ya Mro - IT Support and Cybersecurity.">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, sans-serif;
+      color: #172b4d;
+      background: #f7f9fc;
+      line-height: 1.7;
+    }
+    header {
+      background: white;
+      padding: 18px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 12px #0000000b;
+    }
+    .logo { font-size: 24px; font-weight: bold; color: #1261d6; }
+    nav a {
+      text-decoration: none;
+      color: #263750;
+      margin-left: 22px;
+      font-size: 14px;
+    }
+    .hero {
+      padding: 100px 8%;
+      background: linear-gradient(120deg, #fff, #eaf2ff);
+    }
+    .hero h1 { font-size: clamp(36px, 6vw, 58px); line-height: 1.2; }
+    .hero h1 span { color: #1765d1; }
+    .hero p { max-width: 620px; margin: 20px 0; color: #52647c; }
+    .btn {
+      display: inline-block;
+      background: #1765d1;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 7px;
+      text-decoration: none;
+      margin: 8px 8px 0 0;
+    }
+    section { padding: 65px 8%; }
+    h2 { font-size: 30px; margin-bottom: 22px; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 24px;
+      border-radius: 12px;
+      border: 1px solid #e6ebf3;
+    }
+    .card h3 { color: #1765d1; margin-bottom: 10px; }
+    .muted { color: #63738a; }
+    footer {
+      text-align: center;
+      padding: 28px;
+      background: #10233f;
+      color: white;
+    }
+    @media(max-width:650px) {
+      header { flex-direction: column; gap: 12px; }
+      nav a { margin: 0 7px; font-size: 12px; }
+      .hero { padding: 70px 7%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">PM.</div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#blog">Blog</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h1>Hi, I'm <span>Pran Ya Mro</span></h1>
+    <h3>IT Support | Cybersecurity Enthusiast</h3>
+    <p>
+      Interested in Cybersecurity, Vulnerability Assessment,
+      Web Application Security and IT Infrastructure.
+      Exploring technology and building practical skills.
+    </p>
+    <a class="btn" href="#projects">Explore My Work</a>
+    <a class="btn" href="#contact">Contact Me</a>
+  </div>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p class="muted">
+      I am an IT professional with a Diploma in Computer Engineering.
+      My interests include cybersecurity, web security, networking
+      and technical problem solving. I currently work as an IT Assistant.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="cards">
+      <div class="card"><h3>Cybersecurity</h3><p>Vulnerability Assessment, OWASP, Web Security</p></div>
+      <div class="card"><h3>Web Security</h3><p>SQL Injection, XSS, Authentication, Access Control</p></div>
+      <div class="card"><h3>Networking</h3><p>TCP/IP, LAN, DHCP, DNS, Network Troubleshooting</p></div>
+      <div class="card"><h3>IT Support</h3><p>Hardware, Software, CCTV and Technical Support</p></div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects & Research</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>WordPress Security</h3>
+        <p>WordPress malware analysis, detection and removal practice.</p>
+      </div>
+      <div class="card">
+        <h3>Web Application Security</h3>
+        <p>Practical learning and security testing based on OWASP concepts.</p>
+      </div>
+      <div class="card">
+        <h3>IT Infrastructure</h3>
+        <p>Networking, CCTV monitoring and IT support experience.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="blog">
+    <h2>Cybersecurity Blog</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Understanding SQL Injection</h3>
+        <p>A beginner-friendly introduction to SQL Injection vulnerabilities.</p>
+        <p class="muted">Blog article coming soon.</p>
+      </div>
+      <div class="card">
+        <h3>Understanding XSS</h3>
+        <p>Learning about Cross-Site Scripting and web application security.</p>
+        <p class="muted">Blog article coming soon.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Let's Connect</h2>
+    <p class="muted">Interested in cybersecurity and technology collaboration.</p>
+    <p>GitHub: github.com/YOUR_USERNAME</p>
+    <p>LinkedIn: linkedin.com/in/pranyamro</p>
+    <p>Email: YOUR_EMAIL</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Pran Ya Mro. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
