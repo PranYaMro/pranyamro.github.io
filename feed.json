@@ -10,5 +10,20 @@
         "name": "Pran Ya Mro"
     },
     "items": [
+        {
+            "id": "https://pranyamro.github.io/hi-im-pran-ya-mro/",
+            "url": "https://pranyamro.github.io/hi-im-pran-ya-mro/",
+            "title": "Hi, I&#x27;m Pran Ya Mro",
+            "summary": "Cybersecurity Specialist | IT Support Professional I am an IT professional with a strong interest in cybersecurity, web application security, and IT infrastructure management. I focus on Vulnerability Assessment and Penetration Testing (VAPT), Web Application Security, WordPress Malware Removal, and System Security. I enjoy identifying&hellip;",
+            "content_html": "<p><strong>Cybersecurity Specialist | IT Support Professional</strong></p><p>I am an IT professional with a strong interest in cybersecurity, web application security, and IT infrastructure management.</p><p>I focus on Vulnerability Assessment and Penetration Testing (VAPT), Web Application Security, WordPress Malware Removal, and System Security.</p><p>I enjoy identifying security weaknesses, troubleshooting technical issues, and developing practical solutions to improve digital security.</p><p><strong>Explore My Work | Get In Touch</strong></p>",
+            "image": "https://pranyamro.github.io/media/posts/2/Calm-Professional-in-a-Modern-Office.png",
+            "author": {
+                "name": "Pran Ya Mro"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-12-16T21:01:39+06:00",
+            "date_modified": "2026-12-16T21:11:06+06:00"
+        }
     ]
 }

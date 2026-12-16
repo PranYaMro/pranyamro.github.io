@@ -3,10 +3,33 @@
     <title>Pran Ya Mro</title>
     <link href="https://pranyamro.github.io/feed.xml" rel="self" />
     <link href="https://pranyamro.github.io" />
-    <updated>1970-01-01T06:00:00+06:00</updated>
+    <updated>2026-12-16T21:11:06+06:00</updated>
     <author>
         <name>Pran Ya Mro</name>
     </author>
     <id>https://pranyamro.github.io</id>
 
+    <entry>
+        <title>Hi, I&#x27;m Pran Ya Mro</title>
+        <author>
+            <name>Pran Ya Mro</name>
+        </author>
+        <link href="https://pranyamro.github.io/hi-im-pran-ya-mro/"/>
+        <id>https://pranyamro.github.io/hi-im-pran-ya-mro/</id>
+        <media:content url="https://pranyamro.github.io/media/posts/2/Calm-Professional-in-a-Modern-Office.png" medium="image" />
+
+        <updated>2026-12-16T21:01:39+06:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://pranyamro.github.io/media/posts/2/Calm-Professional-in-a-Modern-Office.png" alt="" />
+                    Cybersecurity Specialist | IT Support Professional I am an IT professional with a strong interest in cybersecurity, web application security, and IT infrastructure management. I focus on Vulnerability Assessment and Penetration Testing (VAPT), Web Application Security, WordPress Malware Removal, and System Security. I enjoy identifying&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://pranyamro.github.io/media/posts/2/Calm-Professional-in-a-Modern-Office.png" class="type:primaryImage" alt="" /></p>
+                <p><strong>Cybersecurity Specialist | IT Support Professional</strong></p><p>I am an IT professional with a strong interest in cybersecurity, web application security, and IT infrastructure management.</p><p>I focus on Vulnerability Assessment and Penetration Testing (VAPT), Web Application Security, WordPress Malware Removal, and System Security.</p><p>I enjoy identifying security weaknesses, troubleshooting technical issues, and developing practical solutions to improve digital security.</p><p><strong>Explore My Work | Get In Touch</strong></p>
+            ]]>
+        </content>
+    </entry>
 </feed>
